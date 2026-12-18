@@ -1,6 +1,6 @@
 {
     "versao": "9.3.4",
     "arquivo": "atualizacao.patch",
-    "sha256_antigo": "4af50f9f5436190f9609217cf92714b9d928d1d19c30a13ee95fdfe3c2785efc",
-    "sha256_novo": "cefc68b245814d71e91bb376f6a3a45e43ed0f0def7e0be6aba2d9dcd564df75"
+    "sha256_antigo": "c44d59d3f658a34a167c2876af5b9c9d2509cf99408f71c89a01c66a491a4a2c",
+    "sha256_novo": "e032230ba8dc0e4440d2523aaa1d7404fcf289c356b76599f288735a7a9521aa"
 }
