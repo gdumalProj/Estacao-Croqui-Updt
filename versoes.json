@@ -1,0 +1,9 @@
+{
+  "formato": 1,
+  "versao_atual": "9.3.5",
+  "marco_zero": {
+    "versao": "9.3.5",
+    "sha256": "f608d1b964b721757aed7b3d2d467d460281ad8c42b60c0ddca6b8b9a17f6964"
+  },
+  "patches": []
+}
