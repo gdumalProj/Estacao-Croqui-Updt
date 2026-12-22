@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "versao_atual": "9.4.3",
+  "versao_atual": "9.4.4",
   "marco_zero": {
     "versao": "9.4.0",
     "sha256": "2ec4f114a87ef37cc829ecc115ca60aad623391617ea52a365783db37ca53897"
@@ -29,6 +29,14 @@
       "sha256_antigo": "5a3a7c2c699cd7e02de5db205513d2e3e7bf523581e440004a0cef5c1c3633cf",
       "sha256_novo": "d773b6ea6ada0b7a6a8284b1744121f316d7c9435ce022efbbb6c52ee7697e31",
       "sha256_patch": "b6e6857fac127908d7954d89eab4242956edb2d9d7fa7220a4f75b00dd68fb84"
+    },
+    {
+      "origem": "9.4.3",
+      "destino": "9.4.4",
+      "arquivo": "patches/9.4.3_9.4.4.patch",
+      "sha256_antigo": "d773b6ea6ada0b7a6a8284b1744121f316d7c9435ce022efbbb6c52ee7697e31",
+      "sha256_novo": "3113453efda36679787caf304a48585035aeba0cb98c29642b22ce00b3ddcb7b",
+      "sha256_patch": "4537c88ab2cf4ff3f105d1f322de4c4c0c0765713be3c7f798087c752cbe4f89"
     }
   ]
 }
