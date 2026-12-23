@@ -25,7 +25,7 @@
     {
       "origem": "9.4.2",
       "destino": "9.4.3",
-      "arquivo": "https://github.com/gdumalProj/Estacao-Croqui-Updt/releases/tag/9.4.2_9.4.3.patch",
+      "arquivo": "https://github.com/gdumalProj/Estacao-Croqui-Updt/releases/download/9.4.4_9.4.5/9.4.4_9.4.5.patch",
       "sha256_antigo": "5a3a7c2c699cd7e02de5db205513d2e3e7bf523581e440004a0cef5c1c3633cf",
       "sha256_novo": "d773b6ea6ada0b7a6a8284b1744121f316d7c9435ce022efbbb6c52ee7697e31",
       "sha256_patch": "b6e6857fac127908d7954d89eab4242956edb2d9d7fa7220a4f75b00dd68fb84"
