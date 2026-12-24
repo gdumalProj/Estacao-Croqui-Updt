@@ -2,3 +2,4 @@ patches/9.4.2_9.4.3.patch
 patches/9.4.4_9.4.5.patch
 *.ini
 patches/9.4.5_9.4.6.patch
+patches/9.4.6_9.4.7.patch

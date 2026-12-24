@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "versao_atual": "9.4.6",
+  "versao_atual": "9.4.7",
   "marco_zero": {
     "versao": "9.4.0",
     "sha256": "2ec4f114a87ef37cc829ecc115ca60aad623391617ea52a365783db37ca53897"
@@ -53,6 +53,14 @@
       "sha256_antigo": "fb3fea68afc314b8b90b033d97097496f5f6d25063584adb357b099835a0f561",
       "sha256_novo": "9757e98d307ff0afc870e0a0ad0346765f37f0f5a31b69390c496c12e39b2173",
       "sha256_patch": "d99d8c4f80de38a87f2d5c425f2dec6124060e2a2794fb15ddaf2b5fe9f70a62"
+    },
+    {
+      "origem": "9.4.6",
+      "destino": "9.4.7",
+      "arquivo": "https://github.com/gdumalProj/Estacao-Croqui-Updt/releases/download/big_patch/9.4.6_9.4.7.patch",
+      "sha256_antigo": "9757e98d307ff0afc870e0a0ad0346765f37f0f5a31b69390c496c12e39b2173",
+      "sha256_novo": "200228bd4aa22b17755179bea9919a23327e0e5fe2d1a387cf6e140120a9c1fa",
+      "sha256_patch": "f1fc279fc610ffce54fd57df878c64e450db71d4523758c33daed2418b6a8b2e"
     }
   ]
 }
